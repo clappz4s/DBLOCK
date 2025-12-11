@@ -1,0 +1,107 @@
+{
+  "project_info": {
+    "project_number": "290153297533",
+    "firebase_url": "https://jachegou-a9846-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "jachegou-a9846",
+    "storage_bucket": "jachegou-a9846.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290153297533:android:9140acb6601851296de314",
+        "android_client_info": {
+          "package_name": "io.builderking.jachegou"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "290153297533-aff05vr6kbfci4c5ri1reqa5l0li3gjh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "io.builderking.jachegou",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "290153297533-2glsi7952573fngnefnpi1op4o70dels.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB2Qdh5_0iUerNIL6UdLbKSPYpfXb48aE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "290153297533-2glsi7952573fngnefnpi1op4o70dels.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "290153297533-35m224fpano3l37la8ojqnirvd9gqivq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.builderking.hubereatsconsumer"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290153297533:android:dcb18a15d8be0b5b6de314",
+        "android_client_info": {
+          "package_name": "io.builderking.jachegouDriver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "290153297533-j881kd3nuuk82l4o2ao7qk5nusr6ub3h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "io.builderking.jachegouDriver",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "290153297533-r09du2v2rb5uislfp0mkupb3b9qsf8mh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "io.builderking.jachegouDriver",
+            "certificate_hash": "b82098756f008450fc2f09d9b169446cab9b2c38"
+          }
+        },
+        {
+          "client_id": "290153297533-2glsi7952573fngnefnpi1op4o70dels.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB2Qdh5_0iUerNIL6UdLbKSPYpfXb48aE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "290153297533-2glsi7952573fngnefnpi1op4o70dels.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "290153297533-35m224fpano3l37la8ojqnirvd9gqivq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.builderking.hubereatsconsumer"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

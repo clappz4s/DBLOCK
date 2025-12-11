@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <!-- Basic App Info -->
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>JáChegou Pro</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>io.builderking.jachegouDriver</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>JáChegou Pro</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>CFBundleSignature</key>
+    <string>JCDR</string>
+    <!-- Google Maps API Key -->
+    <key>GMSApiKey</key>
+    <string>AIzaSyCgf3bWHbLexF1RKB_bkb9dWVR1gkFdbQM</string>
+    <!-- URL Schemes for Firebase / Google Sign-In -->
+    <key>CFBundleURLTypes</key>
+    <array>
+      <dict>
+        <key>CFBundleTypeRole</key>
+        <string>Editor</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+          <string>com.googleusercontent.apps.290153297533-gs1onpediqjpv0thdonmsdt0hg6j1uej</string>
+        </array>
+      </dict>
+    </array>
+    <!-- Enable Deep Linking -->
+    <key>FlutterDeepLinkingEnabled</key>
+    <true/>
+    <!-- iOS Requirements -->
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+    <!-- Permissions -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>O JáChegou precisa de acesso à sua localização atual para procurar lugares próximos</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>O JáChegou precisa de acesso contínuo à sua localização para rastrear viagens mesmo em segundo plano</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>O JáChegou precisa de acesso contínuo à sua localização para rastrear viagens mesmo em segundo plano</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Para tirar uma foto ou gravar um vídeo, o JáChegou precisa de permissão para acessar a câmera.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Para enviar dados, o JáChegou precisa de permissão para acessar a galeria de fotos.</string>
+    <key>NSMotionUsageDescription</key>
+    <string>O JáChegou usa sensores do dispositivo para detectar a direção do veículo</string>
+    <!-- Background Modes (for location tracking) -->
+    <key>UIBackgroundModes</key>
+    <array>
+      <string>location</string>
+      <string>fetch</string>
+    </array>
+    <!-- Storyboards / Launch Screen -->
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <!-- Supported orientations -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationPortraitUpsideDown</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+  </dict>
+</plist>
